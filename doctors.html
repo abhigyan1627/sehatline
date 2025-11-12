@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Doctors — SehatLine</title>
+  <link rel="stylesheet" href="../style.css" /><script defer src="../main.js"></script>
+</head>
+<body>
+  <header class="site-header"><div class="container header-inner"><div class="brand"><span class="logo-emoji">🩺</span><div class="brand-text"><div class="brand-title">SehatLine</div><div class="brand-sub">Your Bihar Health Partner</div></div></div><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#services">Services</a><button class="btn btn-outline" onclick="openService('dashboard')">Dashboard</button></nav></div></header>
+
+  <main class="container">
+    <div class="section-head"><h2>Doctor Specialists</h2><p class="muted">Browse doctors by specialty and book slots.</p></div>
+
+    <div class="card" style="margin-bottom:16px">
+      <label for="specialty">Specialty:</label>
+      <select id="specialty" style="margin-left:8px;padding:8px;border-radius:8px;border:1px solid #e5e7eb">
+        <option value="cardio">Cardiology</option>
+        <option value="ortho">Orthopedics</option>
+        <option value="pedi">Pediatrics</option>
+        <option value="ent">ENT</option>
+      </select>
+      <button class="btn btn-primary" style="margin-left:12px" onclick="filterDoctors()">Search Doctors</button>
+    </div>
+
+    <div id="doctorResults" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px">
+      <!-- doctors loaded by main.js -->
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="copyright">© 2025 SehatLine</div></div></footer>
+</body>
+</html>

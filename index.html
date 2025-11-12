@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SehatLine — Your Bihar Health Partner</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="logo-emoji">🩺</span>
+        <div class="brand-text">
+          <div class="brand-title">SehatLine</div>
+          <div class="brand-sub">Your Bihar Health Partner</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#cities">Cities</a>
+        <a href="#services">Services</a>
+        <a href="/services/hospitals.html">Hospitals</a>
+        <a href="/services/doctors.html">Doctors</a>
+        <button class="btn btn-outline" id="loginBtn">Login / Register</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h1>Healthcare at your doorstep — across Bihar</h1>
+          <p class="lead">Find hospitals, book doctors, order medicines in minutes and get lab tests at home. SehatLine connects you to trusted healthcare services in your city.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#cities">Explore Cities</a>
+            <a class="btn btn-ghost" href="/services/hospitals.html">Browse Hospitals</a>
+          </div>
+          <ul class="features">
+            <li>🏥 Hospitals & Specialists</li>
+            <li>🧪 Path Labs — Sample collection</li>
+            <li>💊 Medicine delivery in ~10 minutes</li>
+          </ul>
+        </div>
+        <div class="hero-right">
+          <img src="https://images.unsplash.com/photo-1580281657521-2b2b0f3b8a4f?auto=format&fit=crop&w=900&q=60" alt="healthcare" />
+        </div>
+      </div>
+    </section>
+
+    <section id="cities" class="section container">
+      <div class="section-head">
+        <h2>Available Cities in Bihar</h2>
+        <p class="muted">Choose your city to view local hospitals, doctors and services.</p>
+      </div>
+
+      <div class="grid city-grid">
+        <div class="card city-card" onclick="openCity('gopalganj')">
+          <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=900&q=60" alt="Gopalganj">
+          <h3>Gopalganj</h3>
+          <p class="muted">Hospitals • Doctors • Medicines</p>
+        </div>
+
+        <div class="card city-card" onclick="openCity('siwan')">
+          <img src="https://images.unsplash.com/photo-1550831107-1553da8c8464?auto=format&fit=crop&w=900&q=60" alt="Siwan">
+          <h3>Siwan</h3>
+          <p class="muted">Local clinics & emergency care</p>
+        </div>
+
+        <div class="card city-card" onclick="openCity('chhapra')">
+          <img src="https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?auto=format&fit=crop&w=900&q=60" alt="Chhapra">
+          <h3>Chhapra</h3>
+          <p class="muted">Specialists & diagnostic labs</p>
+        </div>
+
+        <div class="card city-card" onclick="openCity('patna')">
+          <img src="https://images.unsplash.com/photo-1588774061583-4f2f8d0e6a0a?auto=format&fit=crop&w=900&q=60" alt="Patna">
+          <h3>Patna</h3>
+          <p class="muted">Major hospitals & teleconsult</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section light">
+      <div class="container section-head">
+        <h2>Our Services</h2>
+        <p class="muted">Everything you need for quick and trusted care.</p>
+      </div>
+
+      <div class="container grid services-grid">
+        <div class="card service-card" onclick="openService('pathlabs')">
+          <div class="card-icon">🧪</div>
+          <h3>Path Labs</h3>
+          <p>Home sample collection, fast reports, verified labs.</p>
+        </div>
+
+        <div class="card service-card" onclick="openService('medicine')">
+          <div class="card-icon">💊</div>
+          <h3>Medicine Delivery</h3>
+          <p>Prescription upload & delivery in ~10 minutes (where available).</p>
+        </div>
+
+        <div class="card service-card" onclick="openService('hospitals')">
+          <div class="card-icon">🏥</div>
+          <h3>Hospitals</h3>
+          <p>Search hospitals by specialty, ratings, and distance.</p>
+        </div>
+
+        <div class="card service-card" onclick="openService('doctors')">
+          <div class="card-icon">👩‍⚕️</div>
+          <h3>Doctor Specialists</h3>
+          <p>Verified specialists for appointments and teleconsult.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="two-cols">
+        <div class="card info-card">
+          <h3>How SehatLine works</h3>
+          <ol class="muted">
+            <li>Select your city</li>
+            <li>Choose hospital / lab / doctor</li>
+            <li>Book slot or order medicines</li>
+            <li>Get confirmation & token — skip the queue</li>
+          </ol>
+          <a class="btn btn-primary" href="/services/dashboard.html">Open Patient Dashboard</a>
+        </div>
+
+        <div class="card promo-card">
+          <h3>Quick Access</h3>
+          <ul class="quick-list muted">
+            <li>Emergency Hotline: <strong>102</strong></li>
+            <li>Medicine Delivery: <strong>Available in selected cities</strong></li>
+            <li>Path Labs: <strong>Home collection</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong>SehatLine</strong>
+          <p class="muted">Bringing healthcare closer to Bihar residents.</p>
+        </div>
+        <div>
+          <h4>Quick links</h4>
+          <ul class="muted">
+            <li><a href="/services/hospitals.html">Hospitals</a></li>
+            <li><a href="/services/doctors.html">Doctors</a></li>
+            <li><a href="/services/pathlabs.html">Path Labs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p class="muted">Email: contact@sehatline.example</p>
+          <p class="muted">Phone: +91 70000 00000</p>
+        </div>
+      </div>
+      <div class="copyright">© 2025 SehatLine — All rights reserved</div>
+    </div>
+  </footer>
+</body>
+</html>

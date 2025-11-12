@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hospitals — SehatLine</title>
+  <link rel="stylesheet" href="../style.css" /><script defer src="../main.js"></script>
+</head>
+<body>
+  <header class="site-header"><div class="container header-inner"><div class="brand"><span class="logo-emoji">🩺</span><div class="brand-text"><div class="brand-title">SehatLine</div><div class="brand-sub">Your Bihar Health Partner</div></div></div><nav class="nav"><a href="../index.html">Home</a><a href="../index.html#services">Services</a><button class="btn btn-outline" onclick="openService('dashboard')">Dashboard</button></nav></div></header>
+
+  <main class="container">
+    <div class="section-head"><h2>Hospitals</h2><p class="muted">Search hospitals by city, specialty and services.</p></div>
+
+    <div class="card" style="margin-bottom:20px">
+      <label for="citySelect">Select city:</label>
+      <select id="citySelect" style="margin-left:12px;padding:8px;border-radius:8px;border:1px solid #e5e7eb">
+        <option value="patna">Patna</option>
+        <option value="gopalganj">Gopalganj</option>
+        <option value="siwan">Siwan</option>
+        <option value="chhapra">Chhapra</option>
+      </select>
+      <button class="btn btn-primary" style="margin-left:12px" onclick="filterHospitals()">Search</button>
+    </div>
+
+    <div id="hospitalResults" class="hospital-grid">
+      <!-- results loaded by main.js (static demo) -->
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="copyright">© 2025 SehatLine</div></div></footer>
+</body>
+</html>
